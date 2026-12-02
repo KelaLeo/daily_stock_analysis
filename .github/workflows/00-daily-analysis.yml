@@ -556,11 +556,11 @@ jobs:
           if [ "$MODE" = "data-only" ]; then
             python main.py --dry-run --no-market-review --no-notify $FORCE_RUN_ARG
           elif [ "$MODE" = "market-only" ]; then
-            python main.py --market-review --no-notify $FORCE_RUN_ARG
+            python main.py --market-review $FORCE_RUN_ARG
           elif [ "$MODE" = "stocks-only" ]; then
-            python main.py --no-market-review --no-notify $FORCE_RUN_ARG
+            python main.py --no-market-review $FORCE_RUN_ARG
           else
-            python main.py --no-notify $FORCE_RUN_ARG
+            python main.py $FORCE_RUN_ARG
           fi
       
       - name: 上传分析报告
